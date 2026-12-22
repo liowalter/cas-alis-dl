@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"
+     version="5.1"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xmlns:xi="http://www.w3.org/2001/XInclude"
+     xsi:schemaLocation="http://www.tei-c.org/ns/1.0 ../xsd/TEI-P5/1.7/tei-p5-e-codices_1.7.xsd"
+     xml:lang="deu"
+     xml:id="eCod_bge-fr0075_Hochuli"
+     xml:base="http://www.e-codices.unifr.ch/en/description/bge/fr0075/Hochuli">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title><persName role="author" key="pnd_119558424">Vasque de Lucène</persName>. Traitté des faiz et haultes prouesses de Cyrus</title>
+            </titleStmt>
+            <editionStmt>
+                <edition>Elektronische Version nach TEI P5.1</edition>
+                <respStmt>
+                    <resp>Konvertierung nach TEI: <persName>Brigitte Roux</persName>
+                        <date when="2018-08-16">16.08.2018</date>
+                    </resp>
+                    <name>e-codices - Virtual Manuscript Library of Switzerland</name>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher>e-codices - Virtual Manuscript Library of Switzerland</publisher>
+                <availability status="restricted" n="cc-by">
+                    <licence target="http://creativecommons.org/licenses/by/3.0/">
+                        <p>Creative Commons Attribution 3.0 Unported (CC BY 3.0)</p>
+                    </licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc xml:id="bge-fr0075_Hochuli" xml:lang="fra">
+                    <msIdentifier>
+                        <settlement>Genève</settlement>
+                        <repository>Bibliothèque de Genève</repository>
+                        <idno>Ms. fr. 75</idno>
+                        <altIdentifier type="former">
+                            <idno>N° 168 (collection Petau)</idno>
+                        </altIdentifier>
+                    </msIdentifier>
+                    <head>
+                        <title><persName role="author" key="pnd_119558424">Vasque de Lucène</persName>. Traitté des faiz et haultes prouesses de Cyrus</title>
+                        <origPlace>Ecole flamande</origPlace>
+                        <origDate notBefore="1485" notAfter="1505">fin XVe siècle</origDate>
+                    </head>
+                    <msContents>
+                        <summary>Traduction française de la Cyropédie de <persName role="author" key="pnd_118635808">Xénophon</persName> d’après la traduction latine de <persName role="translator" key="pnd_118741292">Poggio Bracciolini</persName> (<hi rend="italic">Institutio Cyri</hi>)</summary>
+
+                        <msItem>
+                            <locus from="4r" to="6v">fol. 4-6v</locus>
+                            <note>Table des rubriques</note>
+                        </msItem>
+                        <msItem>
+                            <locus from="8r" to="10v">fol. 8-10v</locus>
+                            <note>(I-IIIv°)</note>
+                            <title>Dédicace</title>
+                            <incipit rend="dots-after">A T<supplied><hi rend="italic">r</hi></supplied>es hault, tres puissant et tres excellent prince Charles, par la grace de Dieu duc de Bourgongne, de Lotherique, de Brabant, de Lembourg et de Luxembourg, conte de Flandres, d'Artois, de Bourgoingne, palatin de Haynau, de Hollande, de Zeellande et de Namur etc. Vasque de Lucene, Portugalois, humble service et prompte obeissance mon tres redoubté seigneur, quant aulcuns orront lire ceste histoire du premier Cirus, translantee par moy de latin en françois, ensemble quant ilz regarderont la tres grant similitude de sa vie, meurs et conditions aux vostres, je me doubte qu'ilz ne pensent que je ne l'aye point translatee mais faicte et composee pour deux causes, la premiere adfin de vous complaire</incipit>
+                        </msItem>
+                        <msItem>
+                            <locus from="11r" to="35r">fol. 11-35</locus>
+                            <note>(IIII-XXVIII)</note>
+                            <title> Premier livre</title>
+                            <rubric>Cy commence le premier livre de l’histoire de Cyrus, roy de Perse, composee par Zenophon le philosophe et intitulee de sa tres bonne monarchie, translatee de grec en latin par Pogge de Florence et de latin en françois par Vasque de Lucene. Et ou premier chapitre Zenophon preuve que ja soit ce que bien regner soit difficile toutes fois il est possible</rubric>
+                        </msItem>
+                        <msItem>
+                            <locus from="35r" to="62r">fol. 35-62</locus>
+                            <note>(XXVIII-LIIII)</note>
+                            <title>Second livre</title>
+                            <rubric>Cy commence le second livre de l’istoire du roy Cirus dont le premier chapitre declaire le nombre des Assiriens, des Medois et leurs aliez</rubric>
+                        </msItem>
+                        <msItem>
+                            <locus from="62r" to="91v">fol. 62-91v</locus>
+                            <note>(LIIII-IIIIXXIIII)</note>
+                            <title>Troisième livre</title>
+                            <rubric>Cy commence le tiers livre de l’istoire du roy Cyrus et dit le premier chapitre des admonitions que le roy assirien fist a ses gens, l’oppinion de Ciaxares de marchier et le contraire de Cyrus et que riens ne doubtoit les admonitions de l’adversaire</rubric>
+                        </msItem>
+                        <msItem>
+                            <locus from="92r" to="113r">fol. 92-113</locus>
+                            <note>(IIIIXX IIII-CV)</note>
+                            <title>Quatrième livre</title>
+                            <rubric>Cy commence le quart livre de l’histoire du roy Cyrus de Perse et dit le premier chapitre comment Cyrus donna une place au conducteur des Hircans et des gens d’armes qui vindrent vers lui</rubric>
+                        </msItem>
+                        <msItem>
+                            <locus from="113r" to="136v">fol. 113-136v</locus>
+                            <note>(CV-CXXX)</note>
+                            <title>Cinquième livre</title>
+                            <rubric>Cy commence le Ve livre qui parle de l’ordonnance de Cirus en chemin comment il envoie chevauscheurs, le rapport d’iceulz ensemble d’aulcuns prisonniers et d’une espie</rubric>
+                        </msItem>
+                        <msItem>
+                            <locus from="137r" to="165r">fol. 137-165</locus>
+                            <note>(CXXX-CLVIII)</note>
+                            <title>Sixième livre</title>
+                            <rubric>Cy commence le VI livre de ce present livre et dit comment Crisante conferme et appreuve les remonstrances de Cyrus. Premier chapitre</rubric><lb/>
+                            <explicit><note> Explicit (<locus from="165r">fol. 165</locus>/CLVIII).</note> Cy fine ce present livre qui traitte des faiz et haultes prouesses de Cyrus, lequel fu jadis composé par Zenophon le philosophe, et depuis nagaires translaté de latin en françois par Vasque de Lucene</explicit>
+                            <lb/>
+                            <listBibl>
+                                <head>Edition</head>
+                                <bibl>Danielle <hi>Gallet-Guerne</hi>. <hi rend="italic">Vasque de Lucène et la Cyropédie à la cour de Bourgogne (1470). Le traité de Xenophon mis en français d'après la version latine du Pogge. Etude. Edition des livres I et V.</hi> Genève, Droz (Travaux d’Humanisme et Renaissance, 140), 1974<hi rend="small-caps"></hi></bibl>
+                            </listBibl>
+                        </msItem>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="codex">
+                            <supportDesc material="perg">
+                                <support>parchemin</support>
+                                <extent>
+                                    <measure type="leavesCount">I-III gardes antérieures (foliotées 1-3)  + 165 f. foliotés 4-168  (folios <locus from="165v" to="168v">165v-168v</locus> blancs)</measure>
+                                    <measure type="pageDimensions" n="36 x 25.5 cm">360 x 255 mm</measure>
+                                </extent>
+                                <foliation><p>Foliotation en chiffres romains de I à CLX avec erreurs de foliotation :<lb/>
+                                    - le scribe a oublié de numéroter la page qui suit le folio XXXVI et poursuit la foliotation avec le chiffre XXXVII (f. <locus from="43r">43</locus> et <locus from="45r">45</locus>). Le texte est continu.<lb/>
+                                    - la foliotation passe du folio CXXVIII à CXXXX. (f. <locus from="136r">136</locus> et <locus from="137r">137</locus>). Le texte est continu.<lb/>
+                                    - le scribe a numéroté à deux reprises le folio CXXXII (f. <locus from="139r">139</locus> et <locus from="140r">140</locus>).<lb/>
+                                    - on passe du folio CXXIX au folio CXLI (f. <locus from="147r">147</locus> et <locus from="148r">148</locus>). Le texte est continu.<lb/>
+                                    - les deux folios qui suivent le folio CLVIII ne sont pas foliotés, le folio qui suit ces deux folios est folioté CLIX et le dernier folio collé sur le <locus from="Hintere_Innenseite_b">contre-plat</locus> porte le chiffre CLX, visible sous l’étiquette imprimée.
+                                </p>
+                                    <p>Foliotation moderne en chiffres arabes au crayon gris</p></foliation>
+                                <collation>2 <term>binions</term> (<locus from="1r" to="3v">1-3</locus>), le premier feuillet du binion est collé sur le <locus from="Vordere_Innenseite">contre-plat</locus> ; <locus from="4r" to="7v">4-7v</locus>) + 4 <term>quaternions</term> (<locus from="8r" to="15v">8-15v</locus> ; <locus from="16r" to="23v">16-23v</locus> ; <locus from="24r" to="31v">24-31v</locus> ; <locus from="32r" to="39v">32-39v</locus>) + 1 <term>quinion</term> (<locus from="40r" to="49v">40-49v</locus>) + 1 <term>quaternion</term> (<locus from="50r" to="57v">50-57v</locus>) + 1 <term>quinion</term> (<locus from="58r" to="67v">58-67v</locus>) + 12 <term>quaternions</term> (<locus from="68r" to="75v">68-75v</locus> ; <locus from="76r" to="83v">76-83v</locus> ; <locus from="84r" to="91v">84-91v</locus> ; <locus from="92r" to="99v">92-99v</locus> ; <locus from="100r" to="107v">100-107v</locus> ; <locus from="108r" to="115v">108-115v</locus> ; <locus from="116r" to="123v">116-123v</locus> ; <locus from="124r" to="131v">124-131v</locus> ; <locus from="132r" to="139v">132-139v</locus> ; <locus from="140r" to="147v">140-147v</locus> ; <locus from="148r" to="155v">148-155v</locus> ; <locus from="156r" to="163v">156-163v</locus>) + 1 <term>ternion</term> (<locus from="164r" to="168v">164-168v</locus>) (dernier feuillet collé sur le <locus from="Hintere_Innenseite">contre-plat</locus>)
+                                </collation>
+                                <condition>bon</condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="2" writtenLines="33">Cadre de justification <measure type="written">240 mm x  170 mm</measure> ; 2 colonnes ; réglure à l’encre rouge ; 33 lignes
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote script=" bastarda">
+                                <p>Ecriture bâtarde
+                                </p>
+                            </handNote>
+                        </handDesc>
+                        <decoDesc>
+                            <summary>L’enlumineur est le <persName role="illuminator" key="pnd_128992395">Maître des Livres de prières vers 1500</persName>, actif en <placeName>Flandre</placeName> entre <date>1485 et 1520</date>.</summary>
+                            <decoNote>7 vignettes historiées au début de chaque livre :
+                                <list>
+                                    <item><locus from="8r">Fol. 8</locus> /I. Vasques de Lucène offre son livre à un personnage portant le collier de la Toison d’or (l’<persName>Empereur Maximilien</persName>, grand Maître de la Toison d’or de 1477 à 1500, selon B. <persName><hi rend="small-caps">Gagnebin</hi></persName> ; <persName>Charles le Téméraire</persName> ou <persName>Engilbert de Nassau</persName>, selon H. <persName><hi rend="small-caps">Aubert</hi></persName>)</item>
+                                    <item><locus from="11r">Fol. 11</locus>/IIII. Cyrus enfant conduit près d’Astyage par sa mère Mandane</item>
+                                    <item><locus from="35r">Fol. 35</locus>/XXVIII. Cyrus se sépare de son père</item>
+                                    <item><locus from="62v">Fol. 62v°</locus>/LIIII verso. Le roi des Assyriens parle à son armée</item>
+                                    <item><locus from="92r">Fol. 92</locus>/IIII XX IIII. Cyrus et Gadatas à la porte d’une place forte</item>
+                                    <item><locus from="113v">Fol. 113v°</locus>/CV verso. Cavalerie de Cyrus</item>
+                                    <item><locus from="137r">Fol. 137</locus>/CXXX. Chrysante parle devant Cyrus</item>
+                                </list>
+                            </decoNote>
+                            <decoNote>Rubrique</decoNote>
+                            <decoNote>Lettres champiées</decoNote>
+                            <decoNote>Bout de ligne</decoNote>
+                        </decoDesc>
+                        <additions>
+                            <p>Sur le <locus from="Vordere_Innenseite">contre-plat antérieur</locus>: Au-dessus de l'ex-libris, écrit à l’encre :« On voit à la vignette de la 1e page le Duc de Bourgogne recevant la Cyropedie des mains du traducteur Vasques de Lucéne, Portugalois. J’ai annexé ici le facsimile de la miniature d’un manuscrit de la Cyropédie qui se trouve dans la Bibliothéque de Bruxelles. <persName role="librarian" key="pnd_1089210035">C[harles] Bourrit</persName>, Bibliot. <date>1836</date> ». Dans le coin supérieur, le numéro « 168 ».</p>
+                            <p>F. <locus from="1r">1</locus> : papier calque de la scène de dédicace du manuscrit de Bruxelles (<ref type="altMs">Bruxelles. Bibliothèque royale de Belgique, 11703</ref>), collé sur le folio au moyen d’un cachet de cire rouge. Dans l’angle supérieur droit, lettres « P.P. » (cote ?) et chiffre « 75 » écrit au centre du feuillet. Tampon à l’encre de la Bibliothèque de Genève.</p>
+                            <p>Sur le <locus from="Hintere_Innenseite">contre-plat postérieur</locus> :
+                                -	 3 étiquettes imprimées : 1 à rabat et 2 dans des pochettes portant le nom du premier propriétaire connu du manuscrit, le titre, l’auteur et le traducteur du texte, ainsi que l’année de donation, erronée, à la Bibliothèque de Genève. Le manuscrit a été donné en legs à la Bibliothèque en <date>1756</date> et non en <date>1742</date>, date d’entrée d’<persName>Ami Lullin</persName> dans le comité de direction de la Bibliothèque.
+                                Au bas du contre-plat, ancienne cote d’inventaire de la Bibliothèque publique et universitaire utilisée dans les années <date>1930-1950</date>. : « Inv. 16 ».
+                            </p>
+                        </additions>
+                        <bindingDesc>
+                            <binding notBefore="1600" notAfter="1699">
+                                <p><locus from="Vorderseite">Basane</locus> brune; nervures et fleurons dorés sur le <locus from="Buchrücken">dos</locus> ; filets d'encadrement dorés sur les plats ; <date>XVIIe</date> siècle.
+                                </p>
+                            </binding>
+                        </bindingDesc>
+                    </physDesc>
+                    <history>
+                        <origin><p><persName role="former_possessor" key="pnd_124352723">Engelbert II</persName> de Nassau et de Vianden, chevalier de la Toison d'or (armes au fol. <locus from="8r">8</locus>).</p></origin>
+                        <provenance><p>Sur le <locus from="Vordere_Innenseite">contre-plat antérieur</locus> : ex-libris imprimé d’<persName role="former_possessor" key="pnd_1029969884">Alexandre Petau</persName>. Dans le coin supérieur, le numéro « 168 »
+                        </p></provenance>
+                        <provenance>
+                            <p><persName role="former_possessor" key="pnd_117667455">Ami Lullin</persName> (<date>1720</date>)</p>
+                        </provenance>
+                        <acquisition>Bibliothèque de Genève (legs Ami Lullin, <date>1756</date>)</acquisition>
+                    </history>
+                    <additional>
+                        <adminInfo>
+                            <recordHist>
+                                <source>
+                                    <bibl type="not_for_e-codices">Notice de <persName>Paule Hochuli Dubuis</persName>, Bibliothèque de Genève, <date>2018</date>.</bibl>
+                                </source>
+                            </recordHist>
+                        </adminInfo>
+                        <listBibl>
+                            <listBibl>
+                                <head>Bibliographie du manuscrit</head>
+                                <bibl>Hippolyte <hi rend="small-caps">Aubert</hi>, <hi rend="italic">Notices sur les manuscrits Petau</hi>, Paris, 1911, p. 78-80.</bibl>
+                                <bibl>Bernard <hi rend="small-caps">Gagnebin</hi>, <hi rend="italic">L'enluminure de Charlemagne à François 1er</hi>, Genève, 1976, p. 170-171.</bibl>
+                                <bibl>Beat Matthias <hi rend="small-caps">von Scarpatetti</hi>, <hi rend="italic">Katalog der datierten Handschriften in der Schweiz in lateinischer Schrift vom Anfang des Mittelalters bis 1550</hi>, Dietikon-Zürich, 1983, t. 2, pp. 154-155.</bibl>
+                                <bibl><hi rend="italic">Scriptorium</hi>, t. XLVIII, 1994, B 520.</bibl>
+                                <bibl>Jean <hi rend="small-caps">Senebier</hi>, <hi rend="italic">Catalogue raisonné des manuscrits</hi>, Genève, 1779, p. 340-341.</bibl>
+                                <bibl>Notices IRHT (conservées au Département des manuscrits de la BGE).</bibl>
+                            </listBibl>
+                            <listBibl>
+                                <head>Bibliographie générale</head>
+                                <bibl>Danielle <hi rend="small-caps">Gallet-Guerne</hi>, « Vasque de Lucène », dans <hi rend="italic">Dictionnaire des lettres françaises : Le Moyen Age</hi>, éd. Geneviève Hasenohr et Michel Zink, Fayard, La Pochothèque, 1992, pp. 1471-1472.</bibl>
+                                <bibl>Maurits <hi rend="small-caps">Smeyers</hi>, <hi rend="italic">L’Art de la Miniature flamande du VIIIe su XVIe siècle</hi>, Tournai, 1998, p. 444, 483 (n. 58).</bibl>
+                                <bibl>Lieve de <hi rend="small-caps">Kessel</hi>, « Cambridge University Library MS. ADD. 4100 : a book of hours illuminated by the master of the prayer books of circa 1500 ? » dans <hi rend="italic">The Cambridge bibliographical society</hi>, vol. X, part 2, 1992, p. 182-202.</bibl>
+                                <bibl>Thomas <hi rend="small-caps">Kren</hi> and Scot <hi rend="small-caps">McKendrick</hi>, <hi rend="italic">Illuminating the Renaissance : the triumph of Flemisch manuscript painting in Europe</hi>, Los Angeles : The J. Paul Getty Museum, cop. 2003, p. 394, 401.</bibl>
+                            </listBibl>
+                        </listBibl>
+                    </additional>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <!--
+        <revisionDesc>
+            <change who="" when=""></change>
+        </revisionDesc>
+        -->
+    </teiHeader>
+    <text>
+        <body>
+            <p></p>
+        </body>
+    </text>
+</TEI>

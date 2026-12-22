@@ -1,153 +1,123 @@
 <record xmlns="http://www.loc.gov/MARC21/slim" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd">
-    <leader>01134nas a2200409 c 4500</leader>
+    <leader>01860nam a22003977c 4500</leader>
     <controlfield tag="003">Sz</controlfield>
-    <controlfield tag="005">20250107163421.0</controlfield>
-    <controlfield tag="007">ta</controlfield>
-    <controlfield tag="008">190111c20199999sz qr p 0 b0ger d</controlfield>
-    <controlfield tag="001">991017923627803976</controlfield>
-    <datafield tag="022" ind1="0" ind2=" ">
-        <subfield code="a">2624-8646</subfield>
-        <subfield code="2">40</subfield>
-    </datafield>
+    <controlfield tag="005">20260107174106.0</controlfield>
+    <controlfield tag="007">cr#|||||||||||</controlfield>
+    <controlfield tag="008">250610s2025 sz s 00| 1 fre d</controlfield>
+    <controlfield tag="001">991019572669803976</controlfield>
     <datafield tag="024" ind1="7" ind2=" ">
-        <subfield code="a">https://permalink.snl.ch/bib/sz991017923627803976</subfield>
+        <subfield code="a">https://permalink.snl.ch/bib/sz991019572669803976</subfield>
         <subfield code="2">uri</subfield>
     </datafield>
     <datafield tag="035" ind1=" " ind2=" ">
-        <subfield code="a">(Sz)991017923627803976</subfield>
+        <subfield code="a">(Sz)991019572669803976</subfield>
     </datafield>
     <datafield tag="040" ind1=" " ind2=" ">
         <subfield code="a">Sz</subfield>
-        <subfield code="b">ger</subfield>
+        <subfield code="b">fre</subfield>
         <subfield code="e">rda</subfield>
     </datafield>
-    <datafield tag="041" ind1="0" ind2=" ">
-        <subfield code="a">ger</subfield>
-        <subfield code="a">fre</subfield>
-    </datafield>
     <datafield tag="082" ind1="7" ind2="4">
-        <subfield code="a">020</subfield>
+        <subfield code="a">840</subfield>
+        <subfield code="a">B</subfield>
         <subfield code="2">23sdnb</subfield>
     </datafield>
-    <datafield tag="222" ind1=" " ind2="0">
-        <subfield code="a">Bibliosuisse Info</subfield>
+    <datafield tag="100" ind1="1" ind2=" ">
+        <subfield code="a">Kaiser, Isabelle</subfield>
+        <subfield code="d">1866-1925</subfield>
+        <subfield code="0">(DE-588)116026650</subfield>
+        <subfield code="2">gnd</subfield>
+        <subfield code="4">aut</subfield>
     </datafield>
-    <datafield tag="245" ind1="0" ind2="0">
-        <subfield code="a">Bibliosuisse Info</subfield>
+    <datafield tag="245" ind1="1" ind2="2">
+        <subfield code="a">L'éclair dans la voile</subfield>
+        <subfield code="c">Isabelle Kaiser</subfield>
     </datafield>
     <datafield tag="264" ind1=" " ind2="1">
-        <subfield code="a">Aarau</subfield>
-        <subfield code="b">Bibliosuisse</subfield>
-        <subfield code="c">[2019]-</subfield>
+        <subfield code="a">Bussigny</subfield>
+        <subfield code="b">Bibliothèque numérique romande</subfield>
+        <subfield code="c">2025</subfield>
     </datafield>
     <datafield tag="300" ind1=" " ind2=" ">
-        <subfield code="a">Bände</subfield>
-        <subfield code="b">Illustrationen</subfield>
-        <subfield code="c">30 cm</subfield>
-    </datafield>
-    <datafield tag="310" ind1=" " ind2=" ">
-        <subfield code="a">vierteljährlich</subfield>
+        <subfield code="a">1 ressource en ligne</subfield>
     </datafield>
     <datafield tag="336" ind1=" " ind2=" ">
         <subfield code="b">txt</subfield>
         <subfield code="2">rdacontent</subfield>
     </datafield>
     <datafield tag="337" ind1=" " ind2=" ">
-        <subfield code="b">n</subfield>
+        <subfield code="b">c</subfield>
         <subfield code="2">rdamedia</subfield>
     </datafield>
     <datafield tag="338" ind1=" " ind2=" ">
-        <subfield code="b">nc</subfield>
+        <subfield code="b">cr</subfield>
         <subfield code="2">rdacarrier</subfield>
     </datafield>
-    <datafield tag="362" ind1="0" ind2=" ">
-        <subfield code="a">1. Jahrgang, 1 (Februar 2019)-</subfield>
+    <datafield tag="490" ind1="0" ind2=" ">
+        <subfield code="a">Littérature suisse romande et des régions voisines</subfield>
     </datafield>
-    <datafield tag="546" ind1=" " ind2=" ">
-        <subfield code="a">Texte in Deutsch und Franz</subfield>
+    <datafield tag="520" ind1="3" ind2=" ">
+        <subfield code="a">Dans ce recueil de nouvelles, l’écrivaine déploie plusieurs facettes de son
+            talent de raconteuse d’histoires qui s’attache aux valeurs et aux traditions. Qu’elles se
+            passent dans les montagnes de Nidwalden ou ailleurs, qu’elles soient racontées du point de
+            vue des hommes ou des animaux, il émane de la plupart d’entre elles une générosité
+            désintéressée face à la rudesse du sort.
+        </subfield>
     </datafield>
-    <datafield tag="655" ind1=" " ind2="7">
-        <subfield code="a">Zeitschrift</subfield>
-        <subfield code="0">(DE-588)4067488-5</subfield>
-        <subfield code="2">gnd-content</subfield>
+    <datafield tag="534" ind1=" " ind2=" ">
+        <subfield code="p">Reproduction électronique de</subfield>
+        <subfield code="n">Kaiser, I. (1907). L’éclair dans la voile : Payot</subfield>
     </datafield>
-    <datafield tag="710" ind1="1" ind2=" ">
-        <subfield code="a">Bibliosuisse</subfield>
-        <subfield code="0">(DE-588)1179864980</subfield>
+    <datafield tag="588" ind1=" " ind2=" ">
+        <subfield code="a">Titre et description du fournisseur (10.06.2025)</subfield>
+    </datafield>
+    <datafield tag="710" ind1="2" ind2=" ">
+        <subfield code="a">Bibliothèque numérique romande</subfield>
+        <subfield code="0">(DE-588)1094713554</subfield>
         <subfield code="2">gnd</subfield>
-        <subfield code="4">isb</subfield>
+        <subfield code="4">pbl</subfield>
     </datafield>
-    <datafield tag="780" ind1="0" ind2="1">
-        <subfield code="t">SAB-Info</subfield>
-        <subfield code="x">1423-5595</subfield>
-        <subfield code="w">(Sz)001161153</subfield>
+    <datafield tag="856" ind1="4" ind2="0">
+        <subfield code="u">https://ebooks-bnr.com/ebooks/epub/kaiser_eclair_dans_la_voile.epub
+        </subfield>
+    </datafield>
+    <datafield tag="856" ind1="4" ind2="2">
+        <subfield code="u">https://www.e-helvetica.nb.admin.ch/directAccess?id=bel-5607555</subfield>
+        <subfield code="x">Aux collections numériques de la BN</subfield>
+    </datafield>
+    <datafield tag="939" ind1=" " ind2=" ">
+        <subfield code="a">B</subfield>
+    </datafield>
+    <datafield tag="948" ind1=" " ind2=" ">
+        <subfield code="a">840</subfield>
+    </datafield>
+    <datafield tag="957" ind1=" " ind2=" ">
+        <subfield code="a">fre</subfield>
+    </datafield>
+    <datafield tag="960" ind1=" " ind2=" ">
+        <subfield code="a">vd</subfield>
+    </datafield>
+    <datafield tag="988" ind1=" " ind2=" ">
+        <subfield code="b">2025</subfield>
+    </datafield>
+    <datafield tag="989" ind1=" " ind2=" ">
+        <subfield code="b">2025/11</subfield>
+    </datafield>
+    <datafield tag="992" ind1=" " ind2=" ">
+        <subfield code="a">xehelv</subfield>
+        <subfield code="b">xpop</subfield>
+        <subfield code="c">2025</subfield>
+        <subfield code="d">840</subfield>
+        <subfield code="d">B</subfield>
+        <subfield code="e">14638</subfield>
+        <subfield code="k">vd</subfield>
     </datafield>
     <datafield tag="993" ind1=" " ind2=" ">
         <subfield code="a">sb</subfield>
-        <subfield code="b">2019/06</subfield>
-        <subfield code="c">020</subfield>
-        <subfield code="k">ag</subfield>
-    </datafield>
-    <datafield tag="899" ind1=" " ind2=" ">
-        <subfield code="e">Jg.8:Nr.4(2026:Dez.)</subfield>
-        <subfield code="b">TITANICRR</subfield>
-        <subfield code="c">BPq 638 Fach 564</subfield>
-    </datafield>
-    <datafield tag="899" ind1=" " ind2=" ">
-        <subfield code="e">Jg.8:Nr.3(2026:Sept.)</subfield>
-        <subfield code="b">TITANICRR</subfield>
-        <subfield code="c">BPq 638 Fach 564</subfield>
-    </datafield>
-    <datafield tag="899" ind1=" " ind2=" ">
-        <subfield code="e">Jg. 6 Nr. 1-Jg. 7 Nr. 4</subfield>
-        <subfield code="b">10011</subfield>
-        <subfield code="c">BPq 638 Fach 564</subfield>
-        <subfield code="a">1902341582</subfield>
-        <subfield code="d">BPq 638/2024-2025</subfield>
-    </datafield>
-    <datafield tag="899" ind1=" " ind2=" ">
-        <subfield code="e">Jg.8:Nr.2(2026:Juni)</subfield>
-        <subfield code="b">TITANICRR</subfield>
-        <subfield code="c">BPq 638 Fach 564</subfield>
-    </datafield>
-    <datafield tag="899" ind1=" " ind2=" ">
-        <subfield code="e">Jg.8:Nr.1(2026:März)</subfield>
-        <subfield code="b">TITANICRR</subfield>
-        <subfield code="c">BPq 638 Fach 564</subfield>
-    </datafield>
-    <datafield tag="899" ind1=" " ind2=" ">
-        <subfield code="e">Jg. 4 Nr. 1-Jg. 5 Nr. 4</subfield>
-        <subfield code="b">10011</subfield>
-        <subfield code="c">BPq 638 Fach 564</subfield>
-        <subfield code="a">1902233422</subfield>
-        <subfield code="d">BPq 638/2022-2023</subfield>
-    </datafield>
-    <datafield tag="899" ind1=" " ind2=" ">
-        <subfield code="e">Jg.9:Nr.4(2027:Dez.)</subfield>
-        <subfield code="b">10011</subfield>
-        <subfield code="c">BPq 638 Fach 564</subfield>
-    </datafield>
-    <datafield tag="899" ind1=" " ind2=" ">
-        <subfield code="e">Jg.9:Nr.3(2027:Sept.)</subfield>
-        <subfield code="b">10011</subfield>
-        <subfield code="c">BPq 638 Fach 564</subfield>
-    </datafield>
-    <datafield tag="899" ind1=" " ind2=" ">
-        <subfield code="e">Jg.9:Nr.2(2027:Juni)</subfield>
-        <subfield code="b">10011</subfield>
-        <subfield code="c">BPq 638 Fach 564</subfield>
-    </datafield>
-    <datafield tag="899" ind1=" " ind2=" ">
-        <subfield code="e">Jg.9:Nr.1(2027:März)</subfield>
-        <subfield code="b">10011</subfield>
-        <subfield code="c">BPq 638 Fach 564</subfield>
-    </datafield>
-    <datafield tag="899" ind1=" " ind2=" ">
-        <subfield code="e">Jg. 1 Nr. 1-Jg. 3 Nr. 4</subfield>
-        <subfield code="b">10011</subfield>
-        <subfield code="c">BPq 638 Fach 564</subfield>
-        <subfield code="a">1902119213</subfield>
-        <subfield code="d">BPq 638/2019-2021</subfield>
+        <subfield code="b">2025/11</subfield>
+        <subfield code="c">840</subfield>
+        <subfield code="c">B</subfield>
+        <subfield code="k">vd</subfield>
     </datafield>
 </record>

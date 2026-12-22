@@ -1,0 +1,11 @@
+<person>
+    <name>
+        <last_name>Kuffer</last_name>
+        <first_name>Jean-Louis</first_name>
+    </name>
+    <birthplace>
+        <name>Lausanne</name>
+        <country>Switzerland</country>
+    </birthplace>
+    <profession language="fre">Écrivain</profession>
+</person>

@@ -1,0 +1,18 @@
+<person>
+    <name>
+        <first_name>Meret</first_name>
+        <last_name>Oppenheim</last_name>
+    </name>
+    <birth>
+        <year>1913</year>
+        <place>Berlin</place>
+    </birth>
+    <profession>Peintre</profession>
+    <profession>Sculptrice</profession>
+    <artwork>
+        <title>Le Déjeuner en fourrure</title>
+        <year>1936</year>
+    </artwork>
+</person>
+
+

@@ -1,0 +1,817 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"
+     version="5.1"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xmlns:xi="http://www.w3.org/2001/XInclude"
+     xsi:schemaLocation="http://www.tei-c.org/ns/1.0 ../xsd/TEI-P5/1.7/tei-p5-e-codices_1.7.xsd"
+     xml:lang="deu"
+     xml:id="eCod_bcul-M1016_Doudet"
+     xml:base="http://www.e-codices.unifr.ch/en/description/bcul/M1016/Doudet">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Recueil Grenet</title>
+            </titleStmt>
+            <editionStmt>
+                <edition>Elektronische Version nach TEI P5.1</edition>
+                <respStmt>
+                    <resp>Konvertierung nach TEI: <persName>Marina Bernasconi</persName>
+                        <date when="2020-01-13">13.01.2019</date>
+                    </resp>
+                    <name>e-codices - Virtual Manuscript Library of Switzerland</name>
+                </respStmt>
+            </editionStmt>
+            <publicationStmt>
+                <publisher>e-codices - Virtual Manuscript Library of Switzerland</publisher>
+                <availability status="restricted" n="cc-by">
+                    <licence target="http://creativecommons.org/licenses/by/3.0/">
+                        <p>Creative Commons Attribution 3.0 Unported (CC BY 3.0)</p>
+                    </licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc xml:id="bcul-M1016_Doudet" xml:lang="fra">
+                    <msIdentifier>
+                        <settlement>Lausanne</settlement>
+                        <repository>Bibliothèque Cantonale et Universitaire - Lausanne</repository>
+                        <idno>M 1016</idno>
+                        <altIdentifier type="former">
+                            <idno>Jaunes 155A (XIXe s.)</idno>
+                        </altIdentifier>
+                        <altIdentifier type="alternative">
+                            <idno>Recueil Grenet</idno>
+                        </altIdentifier>
+                    </msIdentifier>
+                    <head>
+                        <title>Recueil Grenet</title>
+                        <origPlace>Genève</origPlace>
+                        <origDate notBefore="1552" notAfter="1567">Après 1542</origDate>
+                    </head>
+                    <msContents>
+                        <msItem>
+                            <locus from="2r" to="86r">f. 2r-86r</locus>
+                            <title>Poèmes de ou attribués à <persName role="author" key="pnd_118731122">Clément Marot</persName></title>
+                            <msItem>
+                                <locus from="2r" to="22r">f. 2r-22r</locus>
+                                <title>Poèmes de <persName role="author" key="pnd_118731122">Clément Marot</persName></title>
+                                <note>(<date>1535-1542</date>), la plupart issus de la tradition manuscrite</note>
+                                <msItem>
+                                    <locus from="2r" to="4v">f. 2r-4v</locus>
+                                    <note>(Ier feuillet manquant)</note>
+                                    <rubric>Au roy, du temps de son exil à Ferrare</rubric>
+                                    <note>[août <date>1535</date>, également <ref type="altMs">ms. Gueffier</ref>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="4v" to="7v">f. 4v-7v</locus>
+                                    <rubric>Espitre du coq à l’asne par Marot à son amy Lyon luy estant à Ferrare le 20 de novembre 1535</rubric>
+                                    <note>[texte composé en novembre <date>1536</date>] </note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="7v" to="12r">f. 7v-12r</locus>
+                                    <rubric>Aultre espitre de Marot, luy estant à Venise le dernier jour de juillet 1536</rubric>
+                                    <note>[novembre <date>1536</date>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="12r" to="16r">f. 12r-16r</locus>
+                                    <rubric>Aultre espitre de Marot du coq à l’asne</rubric>
+                                    <note>[automne <date>1535</date>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="16r" to="17v">f. 16r-17v</locus>
+                                    <rubric>Aultre espitre de Marot qui mandoit aux damoiselles</rubric>
+                                    <note>[<date>1535</date>, se trouve également dans le ms. <ref type="altMs">Soissons 202</ref>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="18r">f. 18r</locus>
+                                    <rubric>Dizain de Marot au chancelier Guillame Poyet</rubric>
+                                    <note>[<date>1542</date>, seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="18r">f. 18r</locus>
+                                    <rubric><supplied>D’un glorieux emprisonné</supplied></rubric>
+                                    <note>[<date>1542</date>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="18v">f. 18v</locus>
+                                    <rubric>D’une espousee</rubric>
+                                    <note>[avant décembre <date>1534</date>, version de l’édition 1538]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="18v">f. 18v</locus>
+                                    <rubric>A la bouche de Dyane</rubric>
+                                    <note>[avant mars <date>1538</date>, version de l’édition 1538]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="19r" to="20r">f. 19r-20r</locus>
+                                    <rubric>Espetre de madame la daulphine escripvant à madame Marguerite</rubric>
+                                    <note> [septembre <date>1542</date>, seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="20v" to="22r">f. 20v-22r</locus>
+                                    <rubric>Espictre du jeune filz de la rue Sainct Denys</rubric>
+                                </msItem>
+                            </msItem>
+                            <msItem>
+                                <locus from="22r" to="54r">f. 22r-54r</locus>
+                                <title>Poèmes de <persName role="author" key="pnd_118731122">Clément Marot</persName></title>
+                                <note>(<date>1526-1532</date>), issus d’éditions imprimées</note>
+                                <msItem>
+                                    <locus from="22r" to="33v">f. 22r-33v</locus>
+                                    <rubric>C’est l’enfert de Clement Marot de Cahors en Quercy</rubric>
+                                    <note>[<date>1526</date> ?, version de l’édition Dolet 1542]</note>
+                                </msItem>
+                                <msItem>
+                                    <note>f. 34r (manquant)<locus from="36r">-36r</locus></note>
+                                    <rubric><supplied>Première épître du coq à l’asne</supplied></rubric>
+                                    <note>[<date>1531</date>, version de l’édition Dolet 1542]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="36r" to="37v">f. 36r-37v</locus>
+                                    <rubric>Marot prisonnier escript au Roy pour sa delivrance.</rubric>
+                                    <note>[<date>1527</date>, version de l’édition 1538]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="37v" to="38v">f. 37v-38v</locus>
+                                    <rubric>A celluy qui l’injuria par escript et ne se osa nommer</rubric>
+                                    <note>[avant <date>1533</date>, version de l’édition 1533]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="38v" to="41r">f. 38v-41r</locus>
+                                    <rubric>Epistre au Roy <supplied rend="italic">pour avoir esté derobé</supplied></rubric>
+                                    <note>[janvier <date>1532</date>, version de l’édition 1538]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="41r">f. 41r</locus>
+                                    <rubric>A ung sien amy sur ce propos</rubric>
+                                    <note>[janvier <date>1532</date>, version de l’édition 1538]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="41v">f. 41v</locus>
+                                    <rubric>A ung qui calunia l’epytre precedente </rubric>
+                                    <note>[janvier <date>1532</date>, version de l’édition 1532]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="41v" to="43r">f. 41v-43r</locus>
+                                    <rubric>Epistre des excuses de Marot faulcement accusé d’avoir fait certains adieux</rubric>
+                                    <note>[<date>1529</date>, version de l’édition 1538]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="43r" to="47v">f. 43r-47v</locus>
+                                    <rubric>Aux dames de Paris qui ne voloient prandre les dictes excuses en payement.</rubric>
+                                    <note>[<date>1529</date>, version de l’édition 1538]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="47v" to="49r">f. 47v-49r </locus>
+                                    <rubric>Au chancellier du Prat nouvellement Cardinal</rubric>
+                                    <note>[<date>1528</date>, version de l’édition 1538]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="49r" to="49v">f. 49r-v</locus>
+                                    <rubric>Au dict seigneur pour se plaindre de monsieur le tresorier Prudhomme.</rubric>
+                                    <note>[<date>1528</date>, version de l’édition 1538]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="49v" to="50v">f. 49v-50v</locus>
+                                    <rubric>Ballade dudict Marot qu’il fit en prison</rubric>
+                                    <note>[<date>1526</date>, version de l’édition Dolet 1542]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="50v" to="51v">f. 50v-51v</locus>
+                                    <rubric>Autre epistre qu’il envoya estant en prison à nostre Maistre Bouchart docteur en theologie</rubric>
+                                    <note>[<date>1526</date>, version de l’édition Dolet 1542]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="51v" to="53r">f. 51v-53r</locus>
+                                    <rubric>Aultre epistre qu’il escript à son amy Lyon</rubric>
+                                    <note>[<date>1526</date>, version de l’édition Dolet 1542]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="53r" to="54r">f. 53r-54r</locus>
+                                    <rubric>Rondeau parfaict envoyé à ses amys aprés sa delivrance, le premier jour de may</rubric>
+                                    <note>[<date>1526</date>, version de l’édition Dolet 1542]</note>
+                                </msItem>
+                            </msItem>
+                            <msItem>
+                                <locus from="54r" to="77v">f. 54r-77v</locus>
+                                <title>Poèmes de coq-à-l’âne </title>
+                                <note>(<date>1541-1544</date>)</note>
+                                <msItem>
+                                    <locus from="54r" to="57v">f. 54r-57v</locus>
+                                    <rubric>Aultre espitre de la poulle à Baudet</rubric>
+                                    <note>[fin <date>1542</date>, seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="58r" to="60r">f. 58r-60r</locus>
+                                    <rubric>Espitre de Marot</rubric>
+                                    <note>[seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="60r" to="61r">f. 60r-61r</locus>
+                                    <rubric>Chanson faicte par Clement Marot</rubric>
+                                    <note>[avant <date>1543/1545</date>, contrafacture de la chanson 35 de <hi rend="italic">L’Adolescence clementine</hi> ; auteur : <persName role="author" key="pnd_142396125">Malingre</persName> ?]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="61r" to="64v">f. 61r-64v</locus>
+                                    <rubric>Aultre epistre de Marot pour la translation des psalmes de David envoyé au Roy</rubric>
+                                    <note>[<date>1541</date>, version de l’édition Roffet 1541]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="64v" to="68v">f. 64v-68v</locus>
+                                    <rubric>Espitre</rubric>
+                                    <note>[été <date>1544</date>, attribution à <persName role="author" key="pnd_118731122">Marot</persName> contestée ; également <ref type="altMs">Soissons 199</ref>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="68v" to="72r">f. 68v-72r</locus>
+                                    <rubric>Autre epistre de Clement Marot, <date>1542</date></rubric>
+                                    <note>[seule source connue, attribution à <persName role="author" key="pnd_118731122">Marot</persName> contestée]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="72r" to="74v">f. 72r-74v</locus>
+                                    <rubric>Autre epistre du coq à la coquette</rubric>
+                                    <note>[à partir de <date>1543</date>, également ms. <ref type="altMs">Soissons 203</ref>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="74v" to="77v">f. 74v-77v</locus>
+                                    <rubric>Autre epistre</rubric>
+                                    <note>[début <date>1542</date>, également <ref type="altMs">ms. Gueffier</ref>]</note>
+                                </msItem>
+                            </msItem>
+                            <msItem>
+                                <locus from="77v" to="83r">f. 77v-83r</locus>
+                                <title>Épigrammes d’inspiration marotique et de satire religieuse</title>
+                                <msItem>
+                                    <locus from="77v" to="78r">f. 77v-78r</locus>
+                                    <note>[Dizain]</note>
+                                    <incipit>De cruaulté Neron a eu le pris</incipit>
+                                    <note>[août <date>1542</date>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="78r">f. 78r</locus>
+                                    <note>[Dizain]</note>
+                                    <incipit>Depuis le temps que Dieu forma la tour</incipit>
+                                    <note>[édition en 1561]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="78v">f. 78v</locus>
+                                    <note>[Dizain]</note>
+                                    <rubric>Ung docteur de Sorbonne amoureulx</rubric>
+                                    <note>[<persName role="author" key="pnd_118731122">Marot</persName> ?, édition <hi rend="italic">Adolescence clementine</hi> 1534 et également ms. <ref type="altMs">Soissons 202</ref>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="78v" to="79r">f. 78v-79r</locus>
+                                    <rubric>Dizain</rubric>
+                                    <incipit>Ces jours un moine alloit chez un libraire</incipit>
+                                    <note>[<persName role="author" key="pnd_121065618">Saint-Marthe</persName>, éditions <hi rend="italic">Poesie françoise</hi> 1540 et <hi rend="italic">Verité cachee</hi> 1559]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="79r">f. 79r</locus>
+                                    <note>[Dizain]</note>
+                                    <incipit>Au jugement d’entre nous autres saiges</incipit>
+                                    <note>[autre version dans <ref type="altMs">Soissons 202</ref>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="79v">f. 79v</locus>
+                                    <note>[Dizain]</note>
+                                    <incipit>Quant à mon nom assemblés vous serez</incipit>
+                                    <note>[<persName role="author" key="pnd_118731122">Marot</persName> ? également dans ms. <ref type="altMs">Wien ÖNB 3252</ref>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="79v">f. 79v</locus>
+                                    <note>[Dizain]</note>
+                                    <incipit>N’est heritier auquel ne plaist lecture</incipit>
+                                    <note>lecture [version de l’édition du Nouveau Testament de Girard 1539]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="80r">f. 80r</locus>
+                                    <note>[Dizain]</note>
+                                    <incipit>Helas, mon Dieu, ton yre soit tornee</incipit>
+                                    <note>[<persName role="author" key="pnd_124384927">Guéroult</persName> ?, <date>1548</date>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="80r">f. 80r</locus>
+                                    <rubric>Dizain</rubric>
+                                    <incipit>Je dors en pais seurement en ma couche</incipit>
+                                    <note>[seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="80v">f. 80v</locus>
+                                    <rubric>Huitain</rubric>
+                                    <incipit>Certaine femme allant oyr la messe</incipit>
+                                    <note>[seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="80v">f. 80v</locus>
+                                    <rubric>Dizain</rubric>
+                                    <incipit>Or sa Jenyn disoit le bon curé</incipit>
+                                    <note>[seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="81r">f. 81r</locus>
+                                    <rubric>Dizain</rubric>
+                                    <incipit>Ung homme ayant ung chesne vermolu</incipit>
+                                    <note>[seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="81r">f. 81r</locus>
+                                    <rubric>Dizain</rubric>
+                                    <incipit>Ainsi que aux champs le vicaire sortoit</incipit>
+                                    <note>[seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="81v">f. 81v</locus>
+                                    <rubric>Dizain</rubric>
+                                    <incipit>Guillot ayant desjuné de matin</incipit>
+                                    <note>[seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="81v">f. 81v</locus>
+                                    <note>[Dizain]</note>
+                                    <incipit>Ung million de dixains bien rithmez</incipit>
+                                    <note>[seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="82r">f. 82r</locus>
+                                    <rubric>Dizain</rubric>
+                                    <incipit>Nostre Seigneur est en son propre corps</incipit>
+                                    <note>[seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="82r">f. 82r</locus>
+                                    <note>[Dizain]</note>
+                                    <incipit>Ce digne corps de Crist nostre saulveur</incipit>
+                                    <note>[suite du précédent, seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="82v">f. 82v</locus>
+                                    <rubric>Dizain</rubric>
+                                    <incipit>Martin et Jean passant près de l’eslize</incipit>
+                                    <note>[seule source connue]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="82v">f. 82v</locus>
+                                    <incipit>O bien heureux qui a passé son eage </incipit>
+                                    <note>[<persName role="author" key="pnd_118750801">Mellin de Saint-Gelais</persName>, avant <date>1538</date>, version proche du ms. <ref type="altMs">Condé 523</ref>]</note>
+                                </msItem>
+                            </msItem>
+                            <msItem>
+                                <locus from="83r" to="86r">f. 83r-86r</locus>
+                                <note>Poèmes de <persName role="author" key="pnd_118731122">Clément Marot</persName> et de <persName role="author" key="pnd_139644431">Jean Chaperon</persName>, issus d’éditions imprimées (1537-1542)</note>
+                                <msItem>
+                                    <locus from="83r" to="84r">f. 83r-84r</locus>
+                                    <rubric>Le dieu gard de Marot à la cour</rubric>
+                                    <note>[début <date>1537</date>, version de l’édition Dolet 1542]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="84r" to="85r">f. 84r-85r</locus>
+                                    <rubric>Marot à l’empereur</rubric>
+                                    <note>[janvier <date>1540</date>, version de l’édition Dolet 1542]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="85r" to="85v">f. 85r-85v</locus>
+                                    <rubric>Le adieu de France à l’Empereur</rubric>
+                                    <note>[janvier <date>1540</date>, version de l’édition Dolet 1542]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="85v">f. 85v</locus>
+                                    <incipit>Un doux dieu gard Clement cy nous donna <note>[Grenet]</note></incipit>
+                                    <note>[<persName role="author" key="pnd_139644431">Jean Chaperon</persName>, <date>1537</date>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="85v">f. 85v</locus>
+                                    <note>[Triolet] </note>
+                                    <incipit>Suivre Jesus en ses oevres parfaictes </incipit>
+                                    <note>[<persName role="author" key="pnd_139644431">Jean Chaperon</persName>, <date>1537</date>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="86r">f. 86r</locus>
+                                    <note>[Huitain]</note>
+                                    <incipit>Fol est celluy en qui femme du monde</incipit>
+                                    <note>[<persName role="author" key="pnd_139644431">Jean Chaperon</persName>, <date>1537</date>]</note>
+                                </msItem>
+                                <msItem>
+                                    <locus from="86r">f. 86r</locus>
+                                    <note>[Quatrain] </note>
+                                    <incipit>Il est besoing que l’homme soit bien fin </incipit>
+                                    <note>[<persName role="author" key="pnd_139644431">Jean Chaperon</persName>, <date>1537</date>]</note>
+                                </msItem>
+                            </msItem>
+                        </msItem>
+                        <msItem>
+                            <locus from="86r" to="115r">f. 86r-115r</locus>
+                            <title>Poèmes anonymes sur l'éducation et l'écriture</title>
+                            <msItem>
+                                <locus from="86r" to="91v">f. 86r-91v</locus>
+                                <note>[Huitain]</note>
+                                <incipit>Au monde n’a sy grant soulas </incipit>
+                                <note>[suite de 24 huitains sur l’écriture, constituant un alphabet]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="92r">f. 92r</locus>
+                                <note>[Huitain]</note>
+                                <incipit>Et pourtant donc jeunes et vieulx</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="92r">f. 92r</locus>
+                                <note>[Onzain]</note>
+                                <incipit>Venes enfans qui desires sçavoir</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="92v">f. 92v</locus>
+                                <note>[Dizain]</note>
+                                <incipit>A tout honneur sans nul mal ou venyn</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="92v">f. 92v</locus>
+                                <note>[Neuvain]</note>
+                                <incipit>Il est bien vray et quant mon cas contemple</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="93r">f. 93r</locus>
+                                <note>[Douzain]</note>
+                                <incipit>Bonne chose est à ung vray enfant</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="93r" to="96r">f. 93r-96r</locus>
+                                <note>[Quatrain]</note>
+                                <incipit>A tous enfans je faitz pressant </incipit>
+                                <note>[suite de 24 quatrains sur l’éducation, constituant un alphabet]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="96r" to="99r">f. 96r-99r</locus>
+                                <note>[Quatrain]</note>
+                                <incipit>Adam fut pere au gandre humain</incipit>
+                                <note>[suite de 24 quatrains sur l’éducation, constituant un alphabet]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="99r">f. 99r</locus>
+                                <note>[Quatrain]</note>
+                                <incipit>Garde bien que vin ne te face</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="99v" to="100r">f. 99v-100r</locus>
+                                <note>[Ballade]</note>
+                                <incipit>En la saison que terre prant verdure </incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="100r" to="100v">f. 100r-100v</locus>
+                                <note>[Ballade]</note>
+                                <incipit>Envye m’a pris ceste ballade faire</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="101r">f. 101r</locus>
+                                <note>[Rondeau]</note>
+                                <incipit>Venes enfans diligemmant</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="101r">f. 101r</locus>
+                                <note>[Rondeau]</note>
+                                <incipit>Mille douleurs vous feront souspirer</incipit>
+                                <note>[contrafacture de <persName role="author" key="pnd_118731122">Clément Marot</persName>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="101v">f. 101v</locus>
+                                <note>[Rondeau]</note>
+                                <incipit>A tout jamais d’ung voloir immuable</incipit>
+                                <note>[contrafacture de <persName role="author" key="pnd_123613906">Jean Marot</persName>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="102r">f. 102r</locus>
+                                <note>[Rondeau]</note>
+                                <incipit>Subtilz enfans et agilles d’espritz</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="102r" to="103v">f. 102r-103v</locus>
+                                <note>[Quatrain]</note>
+                                <incipit>Soyes certains que Dieu est et dois croire </incipit>
+                                <note>[suite de 13 quatrains sur l’apprentissage de l’écriture ; nom cité f. <locus from="102v">102v</locus> : <persName>Pierre Fugier</persName>] </note>
+                            </msItem>
+                            <msItem>
+                                <locus from="104r" to="113v">f. 104r-113v</locus>
+                                <note>[Huitain]</note>
+                                <incipit>Personne a ma table ne viegne </incipit>
+                                <note>[suite de 41 huitains sur l’apprentissage de l’écriture ; nom cité f. <locus from="107v">107v</locus> : <persName>Simon Bassot</persName>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="114r">f. 114r</locus>
+                                <note>[Douzain]</note>
+                                <incipit>Pour dix escriz en toutes lettres </incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="114r">f. 114r</locus>
+                                <note>[Huitain]</note>
+                                <incipit>Mais touteffois au chef d’œuvre parfaire </incipit>
+                                <note>[suivi de 3 huitains sur la calligraphie]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="115r">f. 115r</locus>
+                                <note>[Quatrain]</note>
+                                <incipit>Adorons un dieu tout puissant </incipit>
+                                <note>[suite de 4 poèmes sur la bonne conduite réformée, constituant un alphabet arrêté à la lettre D]</note>
+                            </msItem>
+                        </msItem>
+                        <msItem>
+                            <locus from="115v" to="141v">f. 115v-141v</locus>
+                            <title>Poésies militantes réformées</title>
+                            <note>(1554-1563)</note>
+                            <msItem>
+                                <locus from="115v" to="118v">f. 115v-118v</locus>
+                                <rubric>Cantique d’ung frere estant prissonyer à Lyon pour la parolle de dieu l’an 1553 estant sur le poin de la mort </rubric>
+                                <note>[<persName role="author" key="pnd_118662864">Th. De Bèze</persName>,<date>1551</date>; probable copie à partir du recueil des <hi rend="italic">Chansons spirituelles</hi> 1554]]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="118v">f. 118v</locus>
+                                <incipit>Le 16 jour du mois de may <date>1555</date> </incipit>
+                                <note>[note en prose sur l'émeute genevoise contre les partisans de <persName>Calvin</persName>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="119r" to="120v">f. 119r-120v</locus>
+                                <incipit>La Monstre des archers tirans au Papegay</incipit>
+                                <note>[version variante du <hi rend="italic">Vray enfoncement des archers qui visent au papegay</hi> <date>1559</date> et du <hi rend="italic">Sac et pieces pour le pape</hi> <date>1561</date>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="120v">f. 120v</locus>
+                                <rubric>Huitain</rubric>
+                                <incipit>Ung pape gay soubz aparance saincte</incipit>
+                                <note>[version variante du <hi rend="italic">Sac et pieces pour le pape</hi> 1561]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="120v" to="121r">f. 120v-121r</locus>
+                                <rubric>Huitain</rubric>
+                                <incipit>Au pape gay archiers que l’on laterre</incipit>
+                                <note>[version variante du <hi rend="italic">Sac et pieces pour le pape</hi> 1561]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="121r">f. 121r</locus>
+                                <rubric>Huitain</rubric>
+                                <incipit>Sus sus archiers qu'un chascun s’esvertue </incipit>
+                                <note>[seule source connue]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="121r">f. 121r</locus>
+                                <rubric>Dizain</rubric>
+                                <incipit>S’il branle fort et quazi abatu </incipit>
+                                <note>[sur <persName>Charles de Lorraine</persName>, <date>1560</date> ? ]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="121v">f. 121v</locus>
+                                <rubric>Enigme</rubric>
+                                <incipit>Je suis de chair et cy chair ne suys pas </incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="122r" to="123v">f. 122r-123v</locus>
+                                <incipit>Seigneur nostre eve assis sous l’ombrage</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="124r">f. 124r</locus>
+                                <rubric>Sur la figure de Dieu archier et coronné</rubric>
+                                <note>[après décembre <date>1560</date>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="124r">f. 124r</locus>
+                                <rubric>Huictain.</rubric>
+                                <incipit>Messieurs de Valence et de Sees</incipit>
+                                <note>[septembre <date>1561</date> ; version variante de <hi rend="italic">Sac et pieces pour le pape</hi> 1561, également dans recueil de Rasse des Neux, <ref type="altMs">Paris, BnF, fr. 22562, f. 103</ref>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="124v" to="125v">f. 124v-125v</locus>
+                                <incipit>Plus on tient le guizart</incipit>
+                                <note>[<date>1562</date>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="126r" to="126v">f. 126r-v</locus>
+                                <incipit>Veu que du tout en Dieu nous cueurs s’appuyent</incipit>
+                                <note>[contrafacture de Marot-Bèze, Ps. 11]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="126v">f. 126v</locus>
+                                <note>[Epigramme]</note>
+                                <incipit>Un bon vielhard aux grans jours demandoit</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="127r">f. 127r</locus>
+                                <note>[Epigramme]</note>
+                                <incipit>Sainct Dominique estant ung jour aux bribes</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="127r">f. 127r</locus>
+                                <note>[Dizain]</note>
+                                <incipit>Vous estes encore Catherine</incipit>
+                            </msItem>
+                            <msItem>
+                                <locus from="127v">f. 127v</locus>
+                                <rubric>Epitaphe.</rubric>
+                                <incipit>Ung repouse blasme et palle</incipit>
+                                <note>[sur la mort d’<persName>Antoine de Bourbon</persName>, novembre <date>1562</date>, également dans recueil de Rasse des Neux, <ref type="altMs">Paris, BnF, fr. 25560, f. 75</ref>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="128r">f. 128r</locus>
+                                <incipit>Le 19 decembre 1563</incipit>
+                                <note>[2 notes en prose sur une conspiration visant à livrer <placeName>Genève</placeName> au duc de Savoie, <date>1563-1564</date>] </note>
+                            </msItem>
+                            <msItem>
+                                <locus from="128v">f. 128v</locus>
+                                <rubric>Remonstrance de Ronsard au peuple de France</rubric>
+                                <note>[<persName role="author" key="pnd_118602519">Ronsard</persName>, <date>1562</date>, copie des dix-huit derniers vers de l'oeuvre]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="129r">f. 129r</locus>
+                                <rubric>Epitaphe de Meray executeur du voloir de Dieu sur le pharao Françoys</rubric>
+                                <note>[février <date>1563</date>, également dans recueil de Rasse des Neux, <ref type="altMs">Paris, BnF, fr. 25560, f. 76</ref>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="129v">f. 129v</locus>
+                                <note>[Sizain]</note>
+                                <incipit>Qu’autant en France y eust de fidelle mere</incipit>
+                                <note>[février <date>1563</date>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="130r">f. 130r</locus>
+                                <note>[Sonnet]</note>
+                                <incipit>Nostre maistre Malhard tout par tout mest le nez</incipit>
+                                <note>[<persName role="author" key="pnd_102782733">Conrad Badius</persName> ?, publié dans <hi rend="italic">La Comedie du pape malade</hi>, éd. 1562]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="130r">f. 130r</locus>
+                                <note>[Epigramme]</note>
+                                <rubric>D’un bastard de curé</rubric>
+                            </msItem>
+                            <msItem>
+                                <locus from="130v">f. 130v</locus>
+                                <note>[Epigramme]</note>
+                                <rubric>De l’ivention de l’habit des moynes </rubric>
+                                <note>[également dans Rasse des Neux <ref type="altMs">Paris, BnF, fr. 22560, f. 131r</ref>] </note>
+                            </msItem>
+                            <msItem>
+                                <locus from="130r">f. 130r</locus>
+                                <note>[Epigramme]</note>
+                                <rubric>D’ung prieur de nonains</rubric>
+                            </msItem>
+                            <msItem>
+                                <locus from="131r">f. 131r</locus>
+                                <note>[Epigramme]</note>
+                                <rubric>D’ung abbé à rouge nez</rubric>
+                                <note>[également dans Rasse des Neux Paris, <ref type="altMs">BnF, fr. 22560, f. 126v</ref>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="131r">f. 131r</locus>
+                                <note>[Epigramme]</note>
+                                <incipit>D’un cordelier ayant sué la verolle</incipit>
+                                <note>[également dans Rasse des Neux Paris, <ref type="altMs">BnF, fr. 22560, f. 126v</ref>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="131v">f. 131v</locus>
+                                <note>[Epigramme]</note>
+                                <rubric>D’un gardien</rubric>
+                            </msItem>
+                            <msItem>
+                                <locus from="131v">f. 131v</locus>
+                                <note>[Epigramme]</note>
+                                <rubric>D’un beau nez</rubric>
+                            </msItem>
+                            <msItem>
+                                <locus from="132r">f. 132r</locus>
+                                <note>[Epigramme]</note>
+                                <rubric>De Monsieur de Bethlehem </rubric>
+                                <note>[sur <persName>Philibert de Beaujeu</persName>, également dans Rasse des Neux <ref type="altMs">BnF, fr. 22560 f. 123r</ref>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="132r">f. 132r</locus>
+                                <note>[Epigramme]</note>
+                                <rubric>D’un cardinal</rubric>
+                                <note>[également dans Rasse des Neux <ref type="altMs">BnF, fr. 22560 f. 130v</ref>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="132v" to="134v">f. 132v-134v</locus>
+                                <note>[Dizains]</note>
+                                <incipit>C’est ung abus entre doze du monde </incipit>
+                                <note>[suite de 12 dizains sur les abus du monde, <persName role="author" key="pnd_104236116">Jean Bouchet</persName>, <hi rend="italic">Genealogies, effigies et epitaphes</hi>, 1545]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="135r" to="136r">f. 135r-136r</locus>
+                                <note>[Dizain] </note>
+                                <incipit>Ung tres grant signe est de vertu en l’homme</incipit>
+                                <note>[suite de 8 dizains moraux, <persName role="author" key="pnd_104236116">Jean Bouchet</persName>, 1545]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="137r">f. 137r</locus>
+                                <rubric>Huitain</rubric>
+                                <incipit>Par l’œil, l’aurelle et par l’espaule</incipit>
+                                <note>[sur les morts d’<persName>Henri II</persName>, <persName>François II</persName> et <persName>Antoine de Bourbon</persName>, 1562 ; également dans Rasse des Neux Paris, <ref type="altMs">BnF, fr. 22560, f. 121</ref>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="137r" to="137v">f. 137r-v</locus>
+                                <incipit>Vous qui venes apres notre siecle doré</incipit>
+                                <note>[éloge des Réformateurs]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="137v">f. 137v</locus>
+                                <incipit>Ung gros prieur son petit fils baisoit</incipit>
+                                <note>[<persName role="author" key="pnd_118731122">Clément Marot</persName>, version de l’édition 1544]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="138r" to="138v">f. 138r-v</locus>
+                                <rubric>La Monstre des archers tirans au Papegay</rubric>
+                                <note>[bifolio inséré ; version variante de <hi rend="italic">Sac et pieces pour le pape</hi> 1561, différente de la copie aux f. <locus from="119r" to="120v">119r-120v</locus>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="140v" to="141r">f. 140v-141r</locus>
+                                <rubric>Les dernieres paroles de Monsr de Passi nommé maistre Jacques Spifame jadis evesque de Nevers</rubric>
+                                <note>[note en prose, <date>1566</date>]</note>
+                            </msItem>
+                            <msItem>
+                                <locus from="141r">f. 141r</locus>
+                                <incipit>Trois choses sont tout d’ung accord</incipit>
+                                <note>[également dans Rasse des Neux <ref type="altMs">BnF, fr. 22560 f. 143r</ref>]</note>
+                            </msItem>
+                        </msItem>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="codex">
+                            <supportDesc material="chart">
+                                <support>papier; filigrane : <watermark>porc-épic couronné surmontant les initiales GR</watermark>, hauteur environ 40mm (proche de <bibl><hi rend="small-caps">Briquet</hi> n°12447</bibl>) ; origine : <placeName>Auvergne</placeName>, années <date>1540</date></support>
+                                <extent>
+                                    <measure type="leavesCount">141 feuillets</measure>
+                                    <measure type="pageDimensions" n="28 x 19,5 cm">28 x 19,5 cm</measure>
+                                </extent>
+                                <foliation>Le foliotage moderne, dans le coin supérieur droit, tient compte de la chute du premier feuillet mais omet l’absence du f. 34.</foliation>
+                                <collation>1<hi rend="sup">er</hi> cahier : 16 folios, (V+1)<locus from="44v" rend="sup">44</locus>, 4 V<locus from="84v" rend="sup">84</locus>, 2 III<locus from="96v" rend="sup">96</locus>, 4 IV<locus from="128v" rend="sup">128</locus>, (IV-1)<locus from="135v" rend="sup">135</locus>, II incluant 1 folio<locus from="141v" rend="sup">141</locus>
+                                </collation>
+                                <condition></condition>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout columns="1">copie sur une colonne, encadrement du texte à partir du f. <locus from="128r">128r</locus>. Ligne double de justification à gauche et à droite.
+                                    <measure type="written"></measure>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc hands="1">
+                            <handNote script="gotica">
+                                <p>gothique cursive, main du XVI<hi rend="sup">e</hi> s. (<persName role="scribe" key="ecod_000061">G. Grenet</persName> ?), avec ajouts plus tardifs au moins d’une autre main f. <locus from="97v">97v</locus>, <locus from="110v">110v</locus>, <locus from="127v">127v</locus> ; bâtarde cursive pour le bifolio inséré <locus from="138v" to="139r">138v-139r</locus>.</p>
+                            </handNote>
+                        </handDesc>
+                        <decoDesc>
+                            <decoNote>f. <locus from="2r" to="33v">2r-33v</locus> : lettrines en forme de feuilles d’acanthe, certaines avec des têtes grotesques, initiales coloriées.</decoNote>
+                            <decoNote>f. <locus from="69r">69r</locus>, <locus from="99r">99r</locus> : lettrines ornées d’un oiseau à la plume.</decoNote>
+                            <decoNote>f. <locus from="138r	">138r</locus> : grotesque, tête de femme dans le fonds de l’initiale.</decoNote>
+                            <decoNote>f. <locus from="8r">8r</locus> : grotesque, banderole avec l’inscription « GRE/NET », chouette.</decoNote>
+                            <decoNote>f. <locus from="1v">1v</locus> : écu d’azur à trois grenades d’or, entouré de deux lions de gueule et surmontant une oie.</decoNote>
+                            <decoNote>f. <locus from="17v">17v</locus> : portrait d’homme souriant.</decoNote>
+                        </decoDesc>
+                        <bindingDesc>
+                            <binding notBefore="1800" notAfter="1899">
+                                <p><locus from="Vorderseite">moderne</locus> (<date>XIX<hi rend="sup">e</hi> s.</date>), recouverte d’un papier en <date>1844</date>. Renfort du dernier cahier par un <locus from="N2r">fragment</locus> de parchemin d’un texte juridique copié sur 2 colonnes, <date>XIV<hi rend="sup">e</hi> s.</date></p>
+                            </binding>
+                        </bindingDesc>
+                        <accMat></accMat>
+                    </physDesc>
+                    <history>
+                        <origin><p>Genève</p></origin>
+                        <provenance><p><hi rend="italic">Parcours du manuscrit</hi><lb/>
+                            Le concepteur et premier possesseur du recueil est <persName role="former_possessor" key="ecod_000061">Gilbert Grenet</persName> (<date>15 ?-1568</date>), marchand originaire de <placeName>Maringues</placeName> (Puy-de-Dôme), devenu bourgeois de Genève en <date>1555</date>, père du pasteur <persName>Abraham Grenet</persName> (<date>1557-1620</date>). Gilbert Grenet est le copiste du manuscrit, dont la rédaction est postérieure à <date>1542</date>.</p></provenance>
+                        <provenance><hi rend="italic">Marques de possession</hi>
+                            <list>
+                                <item><locus from="1r">1r</locus> : signature <persName>Jehan Saury</persName></item>
+                                <item><locus from="1v">1v</locus> : armes de la famille Grenet</item>
+                                <item><locus from="8r">f. 8r</locus>, <locus from="61r">61r</locus>, <locus from="118v">118v</locus>, <locus from="125v">125v</locus> : signatures par l’anagramme Gentil Bregret (Gilbert Grenet)</item>
+                                <item><locus from="94v">94v</locus> : initiales (« JDC ») et signature (« Colony ») de <persName role="former_possessor">Jean-Denis de Cecier</persName>, dit Colony, écrivain réformé du début du XVIIe siècle [e-rara].</item>
+                            </list>
+                        </provenance>
+                        <acquisition>
+                            Selon l’étiquette sur le <locus from="Vordere_Innenseite">contre-plat supérieur</locus>, le volume est entré en <date>1844</date> dans les fonds de la Bibliothèque cantonale par l’entremise de <persName>Louis Favre</persName> (Vich), député au Grand Conseil de l’État de Vaud et héritier probable de la bibliothèque du jurisconsulte <persName>Jean-Marc-Louis Favre</persName> (<date>1733-1793</date>).
+                        </acquisition>
+                    </history>
+                    <additional>
+                        <adminInfo>
+                            <recordHist>
+                                <source>
+                                    <bibl type="not_for_e-codices"><persName>Notice d'Estelle Doudet, Université de Lausanne</persName>, et de <persName>Guillaume Berthon</persName>, Université de Toulon, <date>2020</date>.</bibl>
+                                </source>
+                            </recordHist>
+                        </adminInfo>
+                        <listBibl>
+                            <bibl><hi rend="small-caps">Chavannes</hi> Frédéric, <hi rend="italic">Notice sur un manuscrit du XVI<hi rend="sup">e</hi> siècle appartenant à la Bibliothèque cantonale</hi>, Lausanne, G. Bridel, 1844</bibl>
+                            <bibl><hi rend="small-caps">Doudet</hi> Estelle et <hi rend="small-caps">Berthon</hi> Guillaume, « Le recueil Grenet : collection poétique, pratiques littéraires et réseaux culturels (Genève, XVIe siècle) », <hi rend="italic">Bibliothèque d’Humanisme et Renaissance</hi>, t.82-3, 2020, p. 419-442.</bibl>
+                            <bibl><hi rend="small-caps">Doudet</hi> Estelle, « Performing Protestant Identity through Obscene Poetry. The Grenet Manuscript in the Age of the Printing Press », <hi rend="italic">Obscene means. The Politics of Obscenity at the Age of the Gutenberg Revolution</hi>, ed. Peter Frei, Nelly Labère, Routledge (2021).</bibl>
+                            <bibl><hi rend="small-caps">Droz</hi> Eugénie et <hi rend="small-caps">Plan</hi> Pierre-Paul, « Les dernières années de Clément Marot », <hi rend="italic">Bibliothèque d’Humanisme et Renaissance</hi>, t. 10, 1948, p. 6-68.</bibl>
+                            <bibl><hi rend="small-caps">Fromage</hi> R., « Poésies inédites de Clément Marot (III) », <hi rend="italic">Bulletin de la société de l’histoire du protestantisme français</hi>, t. 58, 1909, p. 225-242.</bibl>
+                            <bibl><hi rend="small-caps">Mayer</hi> Claude-Albert, <hi rend="italic">Bibliographie des œuvres de Clément Marot</hi>, Genève, Droz, 1954, p. 47-62.</bibl>
+                            <bibl><hi rend="small-caps">Plattard</hi> Jean, « De l’authenticité de quelques “poésies inédites de Clément Marot” », <hi rend="italic">Bulletin de la société de l’histoire du protestantisme français</hi>, t. 61, 1912, p. 278-280.</bibl>
+                            <bibl><hi rend="small-caps">Villey</hi> Pierre, <hi rend="italic">Tableau chronologique des publications de Marot</hi>, Paris, Champion, 1921, extrait de la <hi rend="italic">Revue du seizième siècle</hi>, t. 7-8, 1920-1921.</bibl>
+                        </listBibl>
+                    </additional>
+
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <!--
+        <revisionDesc>
+            <change who="" when=""></change>
+        </revisionDesc>
+        -->
+    </teiHeader>
+    <text>
+        <body>
+            <p></p>
+        </body>
+    </text>
+</TEI>

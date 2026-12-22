@@ -21,4 +21,4 @@ Le dossier `slides` contient les slides qui sont présentées
 
 ## Télécharger le contenu du support
 
-Pour télécharger tout le contenu de ce support, si vous ne connaissez pas git, le plus simple est d'utiliser le bouton vert "code" qui se trouve en haut à droite sur [https://github.com/liowalter/cas-alis-dl](https://github.com/liowalter/cas-alis-dl) et de choisir l'option "Download ZIP". 
+Pour télécharger tout le contenu de ce support, si vous ne connaissez pas git, le plus simple est d'utiliser le bouton vert "code" qui se trouve en haut à droite sur [https://github.com/liowalter/cas-alis-dl](https://github.com/liowalter/cas-alis-dl) et de choisir l'option "Download ZIP". Puis décompresser le dossier ZIP et ouvrez le dossier complet dans Visual Studio Code. 

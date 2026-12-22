@@ -1,12 +1,12 @@
 <ead
-    xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd"
-    xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+        xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd"
+        xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
     <eadheader
-        langencoding="iso639-2b" scriptencoding="iso15924" dateencoding="iso8601"
-        countryencoding="iso3166-1" repositoryencoding="iso15511" relatedencoding="Marc21"
-        audience="external">
-        <eadid />
+            langencoding="iso639-2b" scriptencoding="iso15924" dateencoding="iso8601"
+            countryencoding="iso3166-1" repositoryencoding="iso15511" relatedencoding="Marc21"
+            audience="external">
+        <eadid/>
         <filedesc>
             <titlestmt>
                 <titleproper>Briefe an die Stadtbibliothek Zofingen</titleproper>
@@ -22,15 +22,15 @@
         <did>
             <unitid label="Signatur">StBZ Pb 74u</unitid>
             <dao
-                xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                xlink:href="https://swisscollections.ch/Record/991170432558705501"
-                xlink:title="Katalogeintrag in swisscollections">
+                    xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                    xlink:href="https://swisscollections.ch/Record/991170432558705501"
+                    xlink:title="Katalogeintrag in swisscollections">
             </dao>
             <repository>
                 <corpname
-                    role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                    authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                        role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                        authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                </corpname>
             </repository>
             <langmaterial>
                 <language langcode="ger">Deutsch</language>
@@ -39,9 +39,9 @@
             </langmaterial>
             <origination>
                 <corpname
-                    source="GND" authfilenumber="84370-2" role="Bestandsbildner"
-                    normal="Stadtbibliothek Zofingen"> Stadtbibliothek Zofingen
-</corpname>
+                        source="GND" authfilenumber="84370-2" role="Bestandsbildner"
+                        normal="Stadtbibliothek Zofingen">Stadtbibliothek Zofingen
+                </corpname>
             </origination>
             <unittitle>Briefe an die Stadtbibliothek Zofingen</unittitle>
             <unitdate normal="1694/1834">1694-1834</unitdate>
@@ -55,8 +55,9 @@
         </did>
         <scopecontent>
             <head>Inhaltsangabe</head>
-            <p> Korrespondenz aus der Gründungszeit der Bibliothek; Anfragen an die Bibliothek,
-                Korrespondenz mit dem Zofinger Stadtrat </p>
+            <p>Korrespondenz aus der Gründungszeit der Bibliothek; Anfragen an die Bibliothek,
+                Korrespondenz mit dem Zofinger Stadtrat
+            </p>
         </scopecontent>
         <controlaccess>
             <head>Gattungen</head>
@@ -78,20 +79,20 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:1</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170477980305501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170477980305501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="lat">Lateinisch</language>
                     </langmaterial>
-                    <unittitle> Brief an Johann Jakob Hürsch und Cornelius Suter / von J.R. Rodolph </unittitle>
+                    <unittitle>Brief an Johann Jakob Hürsch und Cornelius Suter / von J.R. Rodolph</unittitle>
                     <unitdate normal="16940721">21. Juli 1694</unitdate>
                     <physdesc>
                         <extent>1 Doppelblatt</extent>
@@ -101,22 +102,23 @@
                 <controlaccess>
                     <head>Personen</head>
                     <persname
-                        source="GND" authfilenumber="122790030" role="Verfasser"
-                        normal="Rodolph, Johann Rudolph"> Rodolph, Johann Rudolph (1646-1718)
-</persname>
-                    <persname role="Adressat" normal="Hürsch, Johann Jakob"> Hürsch, Johann Jakob
-                        (1631-1698) </persname>
+                            source="GND" authfilenumber="122790030" role="Verfasser"
+                            normal="Rodolph, Johann Rudolph">Rodolph, Johann Rudolph (1646-1718)
+                    </persname>
+                    <persname role="Adressat" normal="Hürsch, Johann Jakob">Hürsch, Johann Jakob
+                        (1631-1698)
+                    </persname>
                     <persname
-                        source="GND" authfilenumber="1047226111" role="Adressat"
-                        normal="Suter, Cornelius"> Suter, Cornelius (1757-1845)
-</persname>
+                            source="GND" authfilenumber="1047226111" role="Adressat"
+                            normal="Suter, Cornelius">Suter, Cornelius (1757-1845)
+                    </persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4005762-8" role="Entstehungsort" normal="Bern">
+                            source="GND" authfilenumber="4005762-8" role="Entstehungsort" normal="Bern">
                         Bern
-</geogname>
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -139,20 +141,20 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:2</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170477980105501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170477980105501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="lat">Lateinisch</language>
                     </langmaterial>
-                    <unittitle> Brief an Johann Jakob Hürsch und Cornelius Suter / von Ringier </unittitle>
+                    <unittitle>Brief an Johann Jakob Hürsch und Cornelius Suter / von Ringier</unittitle>
                     <unitdate normal="16940725">In die Jacobi</unitdate>
                     <physdesc>
                         <extent>1 Doppelblatt</extent>
@@ -162,12 +164,13 @@
                 <controlaccess>
                     <head>Personen</head>
                     <persname role="Verfasser" normal="Ringier">Ringier</persname>
-                    <persname role="Adressat" normal="Hürsch, Johann Jakob"> Hürsch, Johann Jakob
-                        (1631-1698) </persname>
+                    <persname role="Adressat" normal="Hürsch, Johann Jakob">Hürsch, Johann Jakob
+                        (1631-1698)
+                    </persname>
                     <persname
-                        source="GND" authfilenumber="1047226111" role="Adressat"
-                        normal="Suter, Cornelius"> Suter, Cornelius (1757-1845)
-</persname>
+                            source="GND" authfilenumber="1047226111" role="Adressat"
+                            normal="Suter, Cornelius">Suter, Cornelius (1757-1845)
+                    </persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -190,15 +193,15 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:3</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478279605501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478279605501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="ger">Deutsch</language>
@@ -214,16 +217,16 @@
                     <head>Personen</head>
                     <persname role="Verfasser" normal="Äschler, Albert">Äschler, Albert</persname>
                     <persname
-                        source="GND" authfilenumber="1047226111" role="Adressat"
-                        normal="Suter, Cornelius"> Suter, Cornelius (1757-1845)
-</persname>
+                            source="GND" authfilenumber="1047226111" role="Adressat"
+                            normal="Suter, Cornelius">Suter, Cornelius (1757-1845)
+                    </persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4688622-9" role="Entstehungsort"
-                        normal="Oberwangen bei Bern"> Oberwangen bei Bern
-</geogname>
+                            source="GND" authfilenumber="4688622-9" role="Entstehungsort"
+                            normal="Oberwangen bei Bern">Oberwangen bei Bern
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -246,15 +249,15 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:4</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478279805501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478279805501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="ger">Deutsch</language>
@@ -270,16 +273,16 @@
                     <head>Personen</head>
                     <persname role="Verfasser" normal="Äschler, Albert">Äschler, Albert</persname>
                     <persname
-                        source="GND" authfilenumber="1047226111" role="Adressat"
-                        normal="Suter, Cornelius"> Suter, Cornelius (1757-1845)
-</persname>
+                            source="GND" authfilenumber="1047226111" role="Adressat"
+                            normal="Suter, Cornelius">Suter, Cornelius (1757-1845)
+                    </persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4688622-9" role="Entstehungsort"
-                        normal="Oberwangen bei Bern"> Oberwangen bei Bern
-</geogname>
+                            source="GND" authfilenumber="4688622-9" role="Entstehungsort"
+                            normal="Oberwangen bei Bern">Oberwangen bei Bern
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -302,21 +305,22 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:5</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478279305501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478279305501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="ger">Deutsch</language>
                     </langmaterial>
-                    <unittitle> Brief an die Herren Inspectoren und Ordinari Verwaltern der
-                        Bibliothec ... Zoffingen / Samuel Rüthi </unittitle>
+                    <unittitle>Brief an die Herren Inspectoren und Ordinari Verwaltern der
+                        Bibliothec ... Zoffingen / Samuel Rüthi
+                    </unittitle>
                     <unitdate normal="16951024">24. Octob. anno 1695</unitdate>
                     <physdesc>
                         <extent>3 Blätter</extent>
@@ -330,9 +334,9 @@
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4088664-5" role="Entstehungsort"
-                        normal="Burgdorf"> Burgdorf
-</geogname>
+                            source="GND" authfilenumber="4088664-5" role="Entstehungsort"
+                            normal="Burgdorf">Burgdorf
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -355,15 +359,15 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:6</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478279205501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478279205501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="ger">Deutsch</language>
@@ -378,20 +382,20 @@
                 <controlaccess>
                     <head>Personen</head>
                     <persname
-                        source="GND" authfilenumber="143593579" role="Verfasser"
-                        normal="Mutach, Samuel"> Mutach, Samuel (1666-1735)
-</persname>
+                            source="GND" authfilenumber="143593579" role="Verfasser"
+                            normal="Mutach, Samuel">Mutach, Samuel (1666-1735)
+                    </persname>
                     <persname
-                        source="GND" authfilenumber="143593579" role="Adressat"
-                        normal="Mutach, Samuel"> Mutach, Samuel (1666-1735)
-</persname>
+                            source="GND" authfilenumber="143593579" role="Adressat"
+                            normal="Mutach, Samuel">Mutach, Samuel (1666-1735)
+                    </persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4005762-8" role="Entstehungsort" normal="Bern">
+                            source="GND" authfilenumber="4005762-8" role="Entstehungsort" normal="Bern">
                         Bern
-</geogname>
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -414,21 +418,22 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:7</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478279105501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478279105501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="ger">Deutsch</language>
                     </langmaterial>
-                    <unittitle> Brief an Messieurs les curateurs de la bibliotheque à Zoffingen / J.
-                        R. Salchlinus </unittitle>
+                    <unittitle>Brief an Messieurs les curateurs de la bibliotheque à Zoffingen / J.
+                        R. Salchlinus
+                    </unittitle>
                     <unitdate normal="16970603">3. Junii 1697</unitdate>
                     <physdesc>
                         <extent>1 Doppelblatt</extent>
@@ -437,15 +442,16 @@
                 </did>
                 <controlaccess>
                     <head>Personen</head>
-                    <persname role="Verfasser" normal="Salchli, Johann Rudolf"> Salchli, Johann
-                        Rudolf (1647-1714) </persname>
+                    <persname role="Verfasser" normal="Salchli, Johann Rudolf">Salchli, Johann
+                        Rudolf (1647-1714)
+                    </persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4785602-6" role="Entstehungsort"
-                        normal="Rüegsau"> Rüegsau
-</geogname>
+                            source="GND" authfilenumber="4785602-6" role="Entstehungsort"
+                            normal="Rüegsau">Rüegsau
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -468,21 +474,22 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:8</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478279005501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478279005501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="ger">Deutsch</language>
                     </langmaterial>
-                    <unittitle> Brief an die Herren Praesidi, Bibliothecariis und übrigen
-                        Mitglideren deß Bibliothec-Rahtes lobl. Statt Zoffingen / Johann Altmann </unittitle>
+                    <unittitle>Brief an die Herren Praesidi, Bibliothecariis und übrigen
+                        Mitglideren deß Bibliothec-Rahtes lobl. Statt Zoffingen / Johann Altmann
+                    </unittitle>
                     <unitdate normal="16981014">14. 8br. 1698</unitdate>
                     <physdesc>
                         <extent>1 Doppelblatt</extent>
@@ -492,16 +499,16 @@
                 <controlaccess>
                     <head>Personen</head>
                     <persname
-                        source="GND" authfilenumber="1014941482" role="Verfasser"
-                        normal="Altmann, Johann"> Altmann, Johann (1664-1723)
-</persname>
+                            source="GND" authfilenumber="1014941482" role="Verfasser"
+                            normal="Altmann, Johann">Altmann, Johann (1664-1723)
+                    </persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4494461-5" role="Entstehungsort"
-                        normal="Gebenstorf"> Gebenstorf
-</geogname>
+                            source="GND" authfilenumber="4494461-5" role="Entstehungsort"
+                            normal="Gebenstorf">Gebenstorf
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -524,21 +531,21 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:9</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478278905501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478278905501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="lat">Lateinisch</language>
                     </langmaterial>
                     <unittitle>Brief an den Zofinger Bibliothekar / J. Baptista Ottius</unittitle>
-                    <unitdate normal="16981031"> Prid. Cal. Nov. MDCXCIIX [=31. Oktober 1698] </unitdate>
+                    <unitdate normal="16981031">Prid. Cal. Nov. MDCXCIIX [=31. Oktober 1698]</unitdate>
                     <physdesc>
                         <extent>1 Blatt</extent>
                         <dimensions>21 x 17 cm</dimensions>
@@ -547,16 +554,16 @@
                 <controlaccess>
                     <head>Personen</head>
                     <persname
-                        source="GND" authfilenumber="101117728" role="Verfasser"
-                        normal="Ott, Johann Baptist"> Ott, Johann Baptist (1661-1744)
-</persname>
+                            source="GND" authfilenumber="101117728" role="Verfasser"
+                            normal="Ott, Johann Baptist">Ott, Johann Baptist (1661-1744)
+                    </persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4068038-1" role="Entstehungsort"
-                        normal="Zürich"> Zürich
-</geogname>
+                            source="GND" authfilenumber="4068038-1" role="Entstehungsort"
+                            normal="Zürich">Zürich
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -579,20 +586,20 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:10</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478278805501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478278805501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="ger">Deutsch</language>
                     </langmaterial>
-                    <unittitle> Brief an Herren N. Sauter, Pfarrern / Johann Rudolph Frey </unittitle>
+                    <unittitle>Brief an Herren N. Sauter, Pfarrern / Johann Rudolph Frey</unittitle>
                     <unitdate normal="17031206">6. xbris 17093</unitdate>
                     <physdesc>
                         <extent>1 Blatt</extent>
@@ -601,18 +608,18 @@
                 </did>
                 <controlaccess>
                     <head>Personen</head>
-                    <persname role="Verfasser" normal="Frey, Johann Rudolf"> Frey, Johann Rudolf </persname>
+                    <persname role="Verfasser" normal="Frey, Johann Rudolf">Frey, Johann Rudolf</persname>
                     <persname
-                        source="GND" authfilenumber="1089799667" role="Adressat"
-                        normal="Suter, Cornelius"> Suter, Cornelius (1650-1732)
-</persname>
+                            source="GND" authfilenumber="1089799667" role="Adressat"
+                            normal="Suter, Cornelius">Suter, Cornelius (1650-1732)
+                    </persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4051993-4" role="Entstehungsort"
-                        normal="Schaffhausen"> Schaffhausen
-</geogname>
+                            source="GND" authfilenumber="4051993-4" role="Entstehungsort"
+                            normal="Schaffhausen">Schaffhausen
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -635,15 +642,15 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:11</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478278705501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478278705501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="ger">Deutsch</language>
@@ -658,16 +665,16 @@
                 <controlaccess>
                     <head>Personen</head>
                     <persname
-                        source="GND" authfilenumber="104292067" role="Verfasser"
-                        normal="Ringier, Johann Heinrich"> Ringier, Johann Heinrich (1668-1745)
-</persname>
+                            source="GND" authfilenumber="104292067" role="Verfasser"
+                            normal="Ringier, Johann Heinrich">Ringier, Johann Heinrich (1668-1745)
+                    </persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4310084-3" role="Entstehungsort"
-                        normal="Zimmerwald"> Zimmerwald
-</geogname>
+                            source="GND" authfilenumber="4310084-3" role="Entstehungsort"
+                            normal="Zimmerwald">Zimmerwald
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -690,15 +697,15 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:12</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478278605501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478278605501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="ger">Deutsch</language>
@@ -714,16 +721,16 @@
                     <head>Personen</head>
                     <persname role="Verfasser" normal="Fischer, S.">Fischer, S.</persname>
                     <persname
-                        source="GND" authfilenumber="13857989X" role="Adressat"
-                        normal="Suter, Johann Rudolf"> Suter, Johann Rudolf (1655-1730)
-</persname>
+                            source="GND" authfilenumber="13857989X" role="Adressat"
+                            normal="Suter, Johann Rudolf">Suter, Johann Rudolf (1655-1730)
+                    </persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4005762-8" role="Entstehungsort" normal="Bern">
+                            source="GND" authfilenumber="4005762-8" role="Entstehungsort" normal="Bern">
                         Bern
-</geogname>
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -746,15 +753,15 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:13</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478278505501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478278505501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="fre">Französisch</language>
@@ -769,17 +776,17 @@
                 <controlaccess>
                     <head>Personen</head>
                     <persname
-                        source="GND" authfilenumber="100087558" role="Verfasser"
-                        normal="Salchli, Jean"> Salchli, Jean (1724-1808)
-</persname>
-                    <persname role="Adressat" normal="Imhof, Samuel"> Imhof, Samuel (-1801) </persname>
+                            source="GND" authfilenumber="100087558" role="Verfasser"
+                            normal="Salchli, Jean">Salchli, Jean (1724-1808)
+                    </persname>
+                    <persname role="Adressat" normal="Imhof, Samuel">Imhof, Samuel (-1801)</persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4034750-3" role="Entstehungsort"
-                        normal="Lausanne"> Lausanne
-</geogname>
+                            source="GND" authfilenumber="4034750-3" role="Entstehungsort"
+                            normal="Lausanne">Lausanne
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -802,21 +809,22 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:14</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478278405501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478278405501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="ger">Deutsch</language>
                     </langmaterial>
-                    <unittitle> Schreiben an den Stadtrat von Zofingen / Peter Suter und das
-                        Bibliothekskollegium </unittitle>
+                    <unittitle>Schreiben an den Stadtrat von Zofingen / Peter Suter und das
+                        Bibliothekskollegium
+                    </unittitle>
                     <unitdate normal="18061018">18. 8bris 1806</unitdate>
                     <physdesc>
                         <extent>8 Blätter</extent>
@@ -830,9 +838,9 @@
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4067930-5" role="Entstehungsort"
-                        normal="Zofingen"> Zofingen
-</geogname>
+                            source="GND" authfilenumber="4067930-5" role="Entstehungsort"
+                            normal="Zofingen">Zofingen
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -854,20 +862,20 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:15</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478278305501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478278305501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="ger">Deutsch</language>
                     </langmaterial>
-                    <unittitle> Schreiben an das Bibliothek-Collegium / Stadtrath von Zofingen </unittitle>
+                    <unittitle>Schreiben an das Bibliothek-Collegium / Stadtrath von Zofingen</unittitle>
                     <unitdate normal="18100830">20. August 1810</unitdate>
                     <physdesc>
                         <extent>1 Doppelblatt</extent>
@@ -877,16 +885,16 @@
                 <controlaccess>
                     <head>Körperschaften</head>
                     <corpname
-                        source="GND" authfilenumber="1148998438" role="Verfasser" normal="Zofingen">
+                            source="GND" authfilenumber="1148998438" role="Verfasser" normal="Zofingen">
                         Zofingen. Stadtrat
-</corpname>
+                    </corpname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4067930-5" role="Entstehungsort"
-                        normal="Zofingen"> Zofingen
-</geogname>
+                            source="GND" authfilenumber="4067930-5" role="Entstehungsort"
+                            normal="Zofingen">Zofingen
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
@@ -908,20 +916,20 @@
                 <did>
                     <unitid label="Signatur">StBZ Pb 74u:16</unitid>
                     <dao
-                        xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
-                        xlink:href="https://swisscollections.ch/Record/991170478108305501"
-                        xlink:title="Katalogeintrag in swisscollections">
+                            xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"
+                            xlink:href="https://swisscollections.ch/Record/991170478108305501"
+                            xlink:title="Katalogeintrag in swisscollections">
                     </dao>
                     <repository>
                         <corpname
-                            role="Bestandshaltende Einrichtung" normal="Zofingen SB"
-                            authfilenumber="CH-000048-1" source="ISIL"> Zofingen SB
-</corpname>
+                                role="Bestandshaltende Einrichtung" normal="Zofingen SB"
+                                authfilenumber="CH-000048-1" source="ISIL">Zofingen SB
+                        </corpname>
                     </repository>
                     <langmaterial>
                         <language langcode="ger">Deutsch</language>
                     </langmaterial>
-                    <unittitle> Brief an Johann Jakob Frickart / von Hofkapellar Grüneisen </unittitle>
+                    <unittitle>Brief an Johann Jakob Frickart / von Hofkapellar Grüneisen</unittitle>
                     <unitdate normal="18340331">31. Merz 1834</unitdate>
                     <physdesc>
                         <extent>1 Doppelblatt</extent>
@@ -931,20 +939,20 @@
                 <controlaccess>
                     <head>Personen</head>
                     <persname
-                        source="GND" authfilenumber="11688830X" role="Verfasser"
-                        normal="Grüneisen, Carl"> Grüneisen, Carl (1802-1878)
-</persname>
+                            source="GND" authfilenumber="11688830X" role="Verfasser"
+                            normal="Grüneisen, Carl">Grüneisen, Carl (1802-1878)
+                    </persname>
                     <persname
-                        source="GND" authfilenumber="104054794" role="Adressat"
-                        normal="Frickart, Johann Jakob"> Frickart, Johann Jakob (1769-1845)
-</persname>
+                            source="GND" authfilenumber="104054794" role="Adressat"
+                            normal="Frickart, Johann Jakob">Frickart, Johann Jakob (1769-1845)
+                    </persname>
                 </controlaccess>
                 <controlaccess>
                     <head>Orte</head>
                     <geogname
-                        source="GND" authfilenumber="4058282-6" role="Entstehungsort"
-                        normal="Stuttgart"> Stuttgart
-</geogname>
+                            source="GND" authfilenumber="4058282-6" role="Entstehungsort"
+                            normal="Stuttgart">Stuttgart
+                    </geogname>
                 </controlaccess>
                 <controlaccess>
                     <head>Gattungen</head>
