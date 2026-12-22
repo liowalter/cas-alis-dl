@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+    <person id="001">
+        <name>
+            <first_name>Meret</first_name>
+            <last_name>Oppenheim</last_Name>
+        </name>
+        <birth>
+            <year>1913</year>
+            <place>Berlin</place>
+        </birth>
+        <profession language=fre>Peintre</profession>
+        <profession language="fre">Sculptrice
+        <artwork>
+            <title>Le Déjeuner en fourrure</title>
+            <year>1936</year>
+        </artwork>
+    </person>
+    <person id="002">
+        <name>
+            <first_name>Alberto</first_name>
+            <last_name>Giacometti</last_name>
+        </name>
+        <birth>
+            <year>1901</year>
+            <place>Borgonovo</birth>
+        </place>
+        <profession>Sculpteur & peintre</profession>
+        <artwork status="Œuvre "majeure"">
+            <title>L'Homme qui marche I</title>
+            <year>1960</year>
+        </artwork>
+        <!-- Informations à vérifier -- >
+    </person>
+</list>
