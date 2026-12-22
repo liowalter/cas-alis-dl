@@ -1,0 +1,10 @@
+<person>
+    <name>
+        <last_name>Kaiser</last_name>
+        <first_name>Isabelle</first_name>
+    </name>
+    <birthplace>
+        <name>Beckenried</name>
+        <country>Switzerland</country>
+    </birthplace>
+</person>

@@ -1,0 +1,11 @@
+<p:person xmlns:p="https://example.org/person"
+          xmlns:geo="https://example.org/geography">
+    <p:name>
+        <p:last_name>Kaiser</p:last_name>
+        <p:first_name>Isabelle</p:first_name>
+    </p:name>
+    <birthplace>
+        <geo:name>Beckenried</geo:name>
+        <country>Switzerland</country>
+    </birthplace>
+</p:person>

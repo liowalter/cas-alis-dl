@@ -1,0 +1,9 @@
+<person>
+    <name>
+        <last_name>Kaiser</last_name>
+        <first_name>Isabelle</first_name>
+    </name>
+    <profession language="fre">Romancière</profession>
+    <profession language="fre">Poétesse</profession>
+    <age_at_first_writing>&lt; 20 ans</age_at_first_writing>
+</person>
